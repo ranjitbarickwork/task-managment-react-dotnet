@@ -1,5 +1,6 @@
 using TaskManagement.Data;
 using TaskManagement.Models;
+using TaskStatus = TaskManagement.Models.TaskStatus;
 
 namespace TaskManagement.GraphQL
 {
@@ -54,5 +55,5 @@ namespace TaskManagement.GraphQL
     }
     
     public record CreateTaskInput(string Title, string? Description);
-    public record UpdateTaskStatusInput(int Id, TaskStatus Status);
+    public record UpdateTaskStatusInput(int Id, Models.TaskStatus Status);
 }

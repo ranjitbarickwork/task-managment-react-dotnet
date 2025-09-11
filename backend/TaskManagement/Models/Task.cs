@@ -4,6 +4,7 @@ namespace TaskManagement.Models
 {
     public class Task
     {
+        [GraphQLType(typeof(IdType))]
         public int Id { get; set; }
         
         [Required]

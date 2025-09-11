@@ -1,10 +1,10 @@
 using Microsoft.EntityFrameworkCore;
 using TaskManagement.Data;
-usQuerying TaskManagement.Models;
+
 
 namespace TaskManagement.GraphQL
 {
-    public class 
+    public class Query
     {
         [UseProjection]
         [UseFiltering]
